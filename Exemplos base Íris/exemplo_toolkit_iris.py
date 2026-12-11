@@ -32,7 +32,7 @@ async def main() -> None:
     schemas = await toolkit.get_tool_schemas()
     print("CONTRATOS GERADOS PELO FRAMEWORK:")
     print(json.dumps(schemas, indent=2, ensure_ascii=False))
-    # Chamada direta da função, sem precisar do modelo. Porém, também podemos usar com modelo, como no exemplo anterior
+    # Chamada direta da função, sem precisar do modelo. Porém, idealmente usaremos com o modelo
     resultado = await consultar_amostra_tool(id_amostra=1)
     print("CHAMADA DIRETA DA TOOL:")
     print(resultado.content[0].text)
