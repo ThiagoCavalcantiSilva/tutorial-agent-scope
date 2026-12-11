@@ -51,11 +51,11 @@ deactivate
 ```
 
 ## 💡 Fluxo para entender o código (ordem dos arquivos)
-1. config_modelo (_local ou _remoto) --> Conexão com o LLM através do servidor
+1. config_modelo (_local ou _remoto) → Conexão com o LLM através do servidor
     - Caso use o Google AI Studio, ver o gemini_compat
-2. exemplo_agente_minimo.py --> Criação de um agente (sem ferramentas, apenas um tutor para perguntas e respostas)
-3. Exemplos base Íris --> Criação de ferramentas
-    - funcao_iris --> Uma função, que virará ferramenta
-    - tool_iris --> Transformando a função anterior em uma ferramenta que pode ser utilizada pelo agente
-    - toolkit_iris --> Reunindo as tools em um toolkit
-    - agente_iris --> Agente utilizando ferramentas
+2. exemplo_agente_minimo.py → Criação de um agente (sem ferramentas, apenas um tutor para perguntas e respostas)
+3. Base Íris → Criação de ferramentas e de um agente
+    - exemplo_funcao_iris → Uma função, que virará ferramenta
+    - exemplo_tool_iris → Transformando a função anterior em uma ferramenta que pode ser utilizada pelo agente
+    - toolkit_iris → Reunindo as tools em um toolkit
+    - agente_iris → Agente utilizando ferramentas

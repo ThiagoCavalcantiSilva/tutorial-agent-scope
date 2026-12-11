@@ -1,4 +1,4 @@
-"""Conexão local usada na aula: LM Studio (ou Ollama compatível)."""
+"""01. Conexão local usada na aula: LM Studio (ou Ollama compatível)."""
 from pydantic import SecretStr
 from agentscope.credential import OpenAICredential
 from agentscope.model import OpenAIChatModel

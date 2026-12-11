@@ -1,4 +1,4 @@
-"""03. Outra foram de criar função é através do FunctionTool, ele registra as funções e Toolkit as reúne.
+"""05. Outra foram de criar função é através do FunctionTool, ele registra as funções e Toolkit as reúne.
 
 As mesmas funções da abordagem manual estão em exemplo_funcao_iris.py.
 O framework gera os parâmetros do schema a partir dos tipos e docstrings.

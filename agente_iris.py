@@ -1,14 +1,9 @@
-"""04. Agente usando o toolkit pronto (slides 32 e 33).
+"""06. Agente usando o toolkit pronto (slides 32 e 33).
 
 Requer servidor local ativo. As funções de negócio estão prontas no
 arquivo exemplo_funcao_iris.py e leem iris.data; exemplo_toolkit_iris.py registra
 as duas ferramentas no toolkit. Não há treinamento de classificador.
 """
-
-# Para importar o config_modelo_local que está na pasta anterior
-import sys
-import os
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import asyncio
 from agentscope.agent import Agent, ReActConfig
@@ -16,7 +11,7 @@ from agentscope.state import AgentState
 from agentscope.permission import PermissionContext, PermissionMode
 from agentscope.message import UserMsg
 from config_modelo_local import criar_modelo, exigir_conclusao
-from exemplo_toolkit_iris import toolkit
+from toolkit_iris import toolkit
 
 
 def criar_agente(modelo) -> Agent:

@@ -1,13 +1,8 @@
-"""02. Uma das formas de criar ferramentas: Schema manual.
+"""04. Uma das formas de criar ferramentas: Schema manual.
 
 Requer servidor local ativo. O exemplo termina no resultado da função;
 o ciclo completo com duas ferramentas aparece em exemplo_agente_iris.py.
 """
-
-# Para importar o config_modelo_local que está na pasta anterior
-import sys
-import os
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import asyncio
 import json

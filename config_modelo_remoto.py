@@ -1,4 +1,4 @@
-"""Conexão por API: Groq por padrão; alternativa Gemini comentada."""
+"""01. Conexão por API: Groq por padrão; alternativa Gemini comentada (ver também gemini_compat)."""
 from pathlib import Path
 from dotenv import dotenv_values
 from pydantic import SecretStr

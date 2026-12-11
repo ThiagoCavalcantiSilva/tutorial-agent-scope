@@ -1,3 +1,4 @@
+"""02. Exemplo de agente, sem ferramentas."""
 import asyncio
 from agentscope.agent import Agent
 from agentscope.message import UserMsg

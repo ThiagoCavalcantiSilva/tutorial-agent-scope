@@ -1,4 +1,4 @@
-"""01. Funções de negócio da Iris, sem AgentScope ou modelo.
+"""03. Funções de negócio da Iris, sem AgentScope ou modelo.
 
 Lê iris.data na mesma pasta: quatro medidas em cm e a espécie cadastrada.
 Fonte: https://archive.ics.uci.edu/dataset/53/iris
