@@ -17,7 +17,8 @@ Este projeto fornece exemplos do AgentScope para:
 ## 🧰 Requisitos
 
 - Python **3.11.8**
-- LM Studio
+- Pip atualizado
+- LM Studio / Ollama (local) ou Groq / Google AI Studio (API remota)
 ---
 
 ## ⚙️ Setup do Ambiente
@@ -36,6 +37,8 @@ venv\Scripts\activate
 
 # Instalar dependências
 pip install -r requirements.txt
+
+# Caso for executar o modelo remotamente, criar cópia do ".env.example" e renomear para ".env", alterando a chave respectiva
 
 # Verificar se o AgentScope está na versão esperada (2.0.6)
 pip show agentscope
