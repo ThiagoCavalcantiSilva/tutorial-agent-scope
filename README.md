@@ -57,3 +57,4 @@ deactivate
 3. Exemplos base Íris --> Criação de ferramentas
     - funcao_iris --> Uma função, que virará ferramenta
     - tool_iris --> Transformando a função anterior em uma ferramenta que pode ser utilizada pelo agente
+    - toolkit_iris --> Reunindo as tools em um toolkit
